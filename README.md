@@ -1,16 +1,57 @@
-## Hi there 👋
+<p align="center">
+  <img src="./header.svg" width="100%" />
+</p>
 
-<!--
-**shusyu0918/shusyu0918** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Web Security / Vulnerability Research
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shusyu0918&label=PROFILE+VIEWS&color=555555&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/shusyu0918?style=flat-square&logo=github&color=555555" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## `>_ whoami`
+
+Information Engineering student passionate about cybersecurity,
+vulnerability research, and security tool development.
+
+​```
+role       Security Engineering Student
+focus      Web Security · API Security · Code Analysis
+based      Ishikawa, Japan
+​```
+
+---
+
+## `>_ technical_stack`
+
+​```
+OS         Kali Linux / Windows
+Security   Burp Suite / CodeQL / Nmap / Wireshark
+Language   Python
+Tools      Docker / Git / GitHub
+​```
+
+---
+
+## `>_ interests`
+
+- Web Application Security
+- API Security
+- Vulnerability Research
+- Static Code Analysis
+- Security Tool Development
+
+---
+
+## `>_ projects`
+
+Developing security tools and exploring vulnerability detection.
+
+---
+
+## `>_ contact`
+
+- [GitHub](https://github.com/shusyu0918)
+- [Zenn](https://zenn.dev/shuctf2026625)
