@@ -1,44 +1,63 @@
-  C Y B E R S E C U R I T Y  ·  S E C U R I T Y  E N G I N E E R I N G
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+  <defs>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#999" opacity=".4"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
 
-  SHUN                                  · ─ · ─ ·
-                                      ╱     │     ╲
-  Web Security × Security Research   · ─── · ─── ·
+  <rect width="1000" height="280" fill="#ffffff"/>
+  <rect x="450" width="550" height="280" fill="url(#dots)"/>
+  <rect x="450" width="250" height="280" fill="url(#fade)"/>
 
-  > Analyze. Understand. Secure.        · ─ · ─ ·
+  <g font-family="monospace">
+    <text x="50" y="55" font-size="12" letter-spacing="4" fill="#888">
+      CYBERSECURITY · SECURITY ENGINEERING
+    </text>
 
+    <text x="45" y="132" font-size="72" font-family="Arial, sans-serif" font-weight="300" letter-spacing="8" fill="#222">
+      SHUN
+    </text>
 
-           Web Security / Vulnerability Research
+    <text x="50" y="170" font-size="14" letter-spacing="3" fill="#777">
+      Web Security × Security Research
+    </text>
 
-              [PROFILE VIEWS] [FOLLOW]
+    <text x="50" y="213" font-size="14" fill="#333">
+      &gt; Analyze. Understand. Secure.
+    </text>
+  </g>
 
+  <g stroke="#aaa" stroke-width="1" fill="none" opacity=".45">
+    <path d="M650 180 L700 130 L750 180 L800 130 L850 180 L900 130 L950 80"/>
+    <path d="M650 80 L700 130 L750 80 L800 130 L850 80 L900 130"/>
+    <path d="M700 130 L700 230 L800 230 L850 180"/>
+  </g>
 
-  >_ whoami
-  ───────────────────────────────────────────────────
+  <g fill="#444">
+    <circle cx="700" cy="130" r="3"/>
+    <circle cx="750" cy="180" r="3"/>
+    <circle cx="800" cy="130" r="3"/>
+    <circle cx="850" cy="80" r="3"/>
+    <circle cx="900" cy="130" r="3"/>
+    <circle cx="950" cy="80" r="3"/>
 
-  Information Engineering student interested in
-  cybersecurity and vulnerability research.
+    <circle r="4">
+      <animateMotion
+        dur="6s"
+        repeatCount="indefinite"
+        path="M650 180 L700 130 L750 180 L800 130 L850 180 L900 130 L950 80"/>
+    </circle>
+  </g>
 
-  role      Security Engineering Student
-  focus     Web Security · API Security · Code Analysis
-  based     Ishikawa, Japan
+  <rect x="315" y="201" width="7" height="15" fill="#333">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 
-  ─────╱╲─────╱╲──╱╲────────╱╲──────────────
-
-
-  >_ technical_stack
-  ───────────────────────────────────────────────────
-
-  Burp Suite / CodeQL / Kali Linux / Python
-  Docker / Wireshark / Nmap / Git
-
-
-  >_ projects
-  ───────────────────────────────────────────────────
-
-
-  >_ achievements
-  ───────────────────────────────────────────────────
-
-
-  >_ security_writeups
-  ───────────────────────────────────────────────────
+  <text x="725" y="258" font-family="monospace" font-size="10" letter-spacing="2" fill="#aaa">
+    NETWORK · SECURITY · RESEARCH
+  </text>
+</svg>
