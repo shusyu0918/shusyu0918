@@ -1,57 +1,30 @@
-<p align="center">
-  <img src="./header.svg" width="100%" />
-</p>
+<div align="center">
 
-<h3 align="center">
-  Web Security / Vulnerability Research
-</h3>
+<img src="./header.svg" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shusyu0918&label=PROFILE+VIEWS&color=555555&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/shusyu0918?style=flat-square&logo=github&color=555555" />
-</p>
+<br><br>
 
-## `>_ whoami`
+<img src="https://komarev.com/ghpvc/?username=shusyu0918&color=00b85c&style=flat-square&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/shusyu0918?style=flat-square&color=00b85c&logo=github"/>
 
-Information Engineering student passionate about cybersecurity,
-vulnerability research, and security tool development.
+<br><br>
 
-​```
-role       Security Engineering Student
-focus      Web Security · API Security · Code Analysis
-based      Ishikawa, Japan
-​```
+<img src="https://github-readme-stats.vercel.app/api?username=shusyu0918&show_icons=true&bg_color=050d08&title_color=39ff88&text_color=a3c9af&icon_color=39ff88&border_color=205b38&hide_rank=true" width="49%"/>
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shusyu0918&layout=compact&bg_color=050d08&title_color=39ff88&text_color=a3c9af&border_color=205b38" width="49%"/>
 
-## `>_ technical_stack`
+<br><br>
 
-​```
-OS         Kali Linux / Windows
-Security   Burp Suite / CodeQL / Nmap / Wireshark
-Language   Python
-Tools      Docker / Git / GitHub
-​```
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shusyu0918&bg_color=050d08&color=39ff88&line=00b85c&point=ffffff&area=true&hide_border=true" width="100%"/>
 
----
+<br><br>
 
-## `>_ interests`
+<img src="https://skillicons.dev/icons?i=kali,linux,python,docker,git,github,vscode&theme=dark"/>
 
-- Web Application Security
-- API Security
-- Vulnerability Research
-- Static Code Analysis
-- Security Tool Development
+<br><br>
 
----
+<a href="https://zenn.dev/shuctf2026625">
+<img src="https://img.shields.io/badge/ZENN-050d08?style=for-the-badge&logo=zenn&logoColor=39ff88"/>
+</a>
 
-## `>_ projects`
-
-Developing security tools and exploring vulnerability detection.
-
----
-
-## `>_ contact`
-
-- [GitHub](https://github.com/shusyu0918)
-- [Zenn](https://zenn.dev/shuctf2026625)
+</div>
